@@ -35,7 +35,7 @@ function SettingsPanel({ user, onSave, onCancel }) {
 
       <div className="settings-section danger-section">
         <h3>Danger Zone</h3>
-        <p>Once you delete your account, there is no going back. Please be certain.</p>
+        <p>Once you delete your account, there's no going back. Please be certain.</p>
         <button className="btn-danger">Delete my account</button>
       </div>
 
